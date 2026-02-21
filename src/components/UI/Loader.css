@@ -1,0 +1,42 @@
+.outerDivLoader {
+  border-radius: 100%;
+  background-color: rgb(211, 233, 252);
+  width: 60px;
+  height: 60px;
+  margin: auto !important;
+  justify-content: center;
+  align-items: center;
+}
+.innerDivLoader1 {
+  background-color: rgb(97, 187, 211);
+  border-radius: 100%;
+  animation: inner1 0.5s infinite alternate;
+  width: 30px;
+  height: 30px;
+}
+@keyframes inner1 {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+.innerDivLoader2 {
+  background-color: rgb(211, 156, 97);
+  border-radius: 100%;
+  animation: inner2 0.5s infinite alternate;
+  width: 30px;
+  height: 30px;
+}
+@keyframes inner2 {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.containers {
+  height: 100vh;
+}
